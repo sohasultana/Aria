@@ -1,0 +1,58 @@
+{
+  "Student": {
+    "Description": "User's academic life, study habits, constraints, schedules, and school-related behaviors",
+    "Facts": [
+      {
+        "Fact": "The user is a junior majoring in Computer Science.",
+        "Type": "Profile"
+      },
+      {
+        "Fact": "Prefers studying at night between 10pm and 1am.",
+        "Type": "Preference"
+      },
+      {
+        "Fact": "Usually finishes assignments 1\u20132 days before the deadline.",
+        "Type": "Behavior"
+      }
+    ]
+  },
+  "Son": {
+    "Description": "User's family interactions, responsibilities, and relationship dynamics as a son",
+    "Facts": [
+      {
+        "Fact": "Calls parents once a week, usually on Sunday evening.",
+        "Type": "Behavior"
+      },
+      {
+        "Fact": "Helps run errands when visiting home.",
+        "Type": "Responsibility"
+      }
+    ]
+  },
+  "SoccerPlayer": {
+    "Description": "User's athletic behaviors, training routines, team interactions, and soccer-related preferences",
+    "Facts": [
+      {
+        "Fact": "Plays left wing on an intramural soccer team.",
+        "Type": "Profile"
+      },
+      {
+        "Fact": "Trains twice a week, usually Tuesday and Thursday evenings.",
+        "Type": "Schedule"
+      }
+    ]
+  },
+  "Barista": {
+    "Description": "User's work life, customer interactions, shift patterns, and skills as a barista",
+    "Facts": [
+      {
+        "Fact": "Works part-time at a local coffee shop 20 hours per week.",
+        "Type": "Profile"
+      },
+      {
+        "Fact": "Prefers morning shifts from 7am to 11am.",
+        "Type": "Preference"
+      }
+    ]
+  }
+}
